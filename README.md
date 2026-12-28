@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cat-working-gif-by-jjjjjohn.gif" alt="Gato programando" width="300" />
+<img src="assets/animepc.gif" alt="" width="300" />
 
 # Gustavo Reis
 
