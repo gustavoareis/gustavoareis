@@ -2,7 +2,7 @@
 
 <img src="assets/animepc.gif" alt="" width="300" />
 
-# Gustavo Reis
+## `gustavoreis@desktop:~$`
 
 Estudante de Telemática no IFCE · Fortaleza, CE
 
@@ -15,7 +15,7 @@ Estudante de Telemática no IFCE · Fortaleza, CE
 </div>
 
 ```python
-gustavo = {
+gustavoreis = {
     "role": "full stack developer",
     "focus": [
         "aplicações web",
