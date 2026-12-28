@@ -1,54 +1,43 @@
 <div align="center">
 
-## 🍂 Hi, Welcome to my pf!
-  
-<img alt="Coding Cat" width="300" src="assets/cat-working-gif-by-jjjjjohn.gif" />
+<img src="assets/cat-working-gif-by-jjjjjohn.gif" alt="Gato programando" width="300" />
 
----
+# Gustavo Reis
 
-### 🌐 Let's Connect
-  
-<a href="https://www.linkedin.com/in/gustavoalreisz/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<!-- <a href="https://www.youtube.com/@tizilPrime" target="_blank">
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-</a> -->
-<a href="https://www.instagram.com/gustavoreisz_/" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="mailto:gustavoalreisz@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+Estudante de Telemática no IFCE · Fortaleza, CE
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-181717?style=flat-square)](https://www.linkedin.com/in/gustavoalreisz/)
+[![Instagram](https://img.shields.io/badge/Instagram-181717?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/gustavoreisz_/)
+[![Gmail](https://img.shields.io/badge/Gmail-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:gustavoalreisz@gmail.com)
 
-## 🛠️ My Tech Stack
+<br />
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <b>Frontend</b><br>
-      <img src="https://skillicons.dev/icons?i=angular,js,ts,nextjs,flutter" />
-    </td>
-    <td align="center" width="33%">
-      <b>Backend</b><br>
-      <img src="https://skillicons.dev/icons?i=python,nodejs,go,cpp,cs,php" />
-    </td>
-    <td align="center" width="33%">
-      <b>Infra & Tools</b><br>
-      <img src="https://skillicons.dev/icons?i=docker,git,postgres,linux,githubactions" />
-    </td>
-  </tr>
-</table>
+</div>
 
----
+```python
+gustavo = {
+    "role": "full stack developer",
+    "focus": [
+        "aplicações web",
+        "desenvolvimento com agentes de IA",
+        "python automation",
+    ],
+    "principle": "começa simples, testa e melhora",
+    "status": "provavelmente testando alguma ideia nova",
+}
+```
 
-## 📊 GitHub Ecosystem
+<div align="center">
 
-<p align="center">
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=gustavoareis&theme=dracula" />
-  <img height="180em" src="https://github-readme-stats-two-nu.vercel.app/api/top-langs/?username=gustavoareis&layout=compact&langs_count=7&theme=dracula"/>
-</p>
+### Stack
+
+<img src="https://skillicons.dev/icons?i=angular,nextjs,js,ts,flutter,python,nodejs,go,cpp,cs,php,postgres,docker,linux,git,githubactions&perline=8" alt="Angular, Next.js, JavaScript, TypeScript, Flutter, Python, Node.js, Go, C++, C#, PHP, PostgreSQL, Docker, Linux, Git, GitHub Actions" />
+
+<br />
+
+### GitHub
+
+<img height="165" src="https://streak-stats.demolab.com/?user=gustavoareis&theme=transparent&hide_border=true" alt="Sequência de contribuições" />
+<img height="165" src="https://github-readme-stats-two-nu.vercel.app/api/top-langs/?username=gustavoareis&layout=compact&langs_count=6&theme=transparent&hide_border=true" alt="Linguagens mais usadas" />
 
 </div>
